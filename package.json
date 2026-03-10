@@ -1,0 +1,32 @@
+{
+  "name": "boilerplate-project",
+  "version": "1.0.0",
+  "description": "Boilerplate project for OutSystems UI using Vite as build tool.",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "watch": "vite build --watch",
+    "preview": "vite preview",
+    "prepare": "husky install"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^17.0.0",
+    "@commitlint/config-conventional": "^17.0.0",
+    "autoprefixer": "^10.4.16",
+    "husky": "^8.0.1",
+    "outsystems-ui": "^2.23.0",
+    "postcss": "^8.4.31",
+    "postcss-sort-media-queries": "^5.2.0",
+    "sass": "^1.69.5",
+    "vite": "^7.1.11"
+  },
+  "browserslist": [
+    "last 3 versions",
+    "> 2%"
+  ],
+  "dependencies": {
+    "gulp": "^5.0.1",
+    "npm": "^11.6.2"
+  }
+}

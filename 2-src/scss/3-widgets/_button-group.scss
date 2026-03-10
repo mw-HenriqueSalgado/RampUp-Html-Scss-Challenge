@@ -1,0 +1,36 @@
+// arrow pai
+.back-arrow-top-title {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-left: 3px solid var(--color-primary);
+  border-bottom: 3px solid var(--color-primary);
+  transform: rotate(45deg);
+  margin-left: 2rem;
+}
+.front-arrow-top-breadcrumbs {
+    position: relative;
+    content: "";
+    display: inline-block;
+    width: 0.5em;
+    height: 0.5em;
+    border-right: 1px solid var(--color-text-soft);
+    border-top: 1px solid var(--color-text-soft);
+    transform: rotate(45deg);
+    margin-right: 0.5em;
+}
+.sidebar-separators {
+  width: 0.3rem;
+  height: 4rem;
+  border-left: 1px solid var(--color-text-soft);
+  margin: 0 0.8rem;
+  opacity: 0.5;
+}
+.front-arrow-sidebar {
+  width: 0.3rem;
+  height: 0.3rem;
+  border-left: 3px solid white;
+  border-top: 3px solid white;
+  transform: rotate(135deg);
+  margin: 0 0.8rem;
+}
+

@@ -1,0 +1,101 @@
+
+.cards {
+    align-items: center;
+}
+
+.card-sectioned {
+
+    &__items {
+        width: 50vw;
+        margin: 2rem auto 2rem 1rem;
+        display: grid;
+        grid-template-columns:repeat(2, 1fr);
+        grid-gap: 1.5rem;
+    }
+    &__item {
+        position: relative;
+        overflow: hidden;
+        border-radius: var(--border-radius-soft);
+        background: rgba(255, 255, 255, 0.807);
+
+        .card-content {
+            margin: var(--margin-card-content);
+
+            .card-content-header {
+                padding: 0.5rem;
+                display: flex;
+
+                img {
+                    width: 4rem;
+                    height: auto;
+                    align-self: center;
+                    border-radius: var(--border-radius-circle);
+                }
+
+                .card-info-header {
+                    padding-left: 1rem;
+
+                    &__name {
+                        font-size: var(--font-size-base);
+                    }
+                    &__role {
+                        font-size: var(--font-size-xs);
+                        opacity: 0.5;
+                    }
+                }
+
+                .card-info-kebab {
+                    margin-left: auto;
+
+                        i {
+                            color: lightgray;
+                            cursor: pointer;
+
+                            &:hover {
+                            color: black;
+                        }
+                    }
+                }
+            }
+
+            .card-content-main {
+                padding: 0 0 0.5rem 0.5rem;
+
+                &__desc {
+                    width: 19vw;
+                    opacity: 0.6;
+
+                }
+
+                i {
+                    color: darkgray;
+                }
+
+                p:not(.card-content-main__desc) {
+                    font-size: var(--font-size-xs);
+                    opacity: 0.5;
+                }
+            }
+
+            .card-content-footer {
+
+                button {
+                    width: 100%;
+                    height: auto;
+                    padding: 0.7rem 0;
+                    border-radius: var(--border-radius-medium);
+                    border: 2px solid transparent;
+                    font-family: inherit;
+                    background: var(--button-card-footer);
+                    color: var(--color-primary);
+                    cursor: pointer;
+
+                    &:hover {
+                        border: 2px solid black;
+                    }
+                }
+            }
+        }
+    }
+}
+

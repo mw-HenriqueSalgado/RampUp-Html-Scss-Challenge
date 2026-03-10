@@ -1,0 +1,22 @@
+.search-bar {
+    display: flex;
+    overflow: hidden;
+    border-bottom: 1px solid lightgrey;
+    margin: 1rem;
+    width: 30vw;
+
+    i {
+        color: var(--color-primary);
+        align-self: center;
+    }
+
+    input {
+        float: left;
+        border: none;
+        width: 100%;
+        margin: 1rem auto 0.5rem 0;
+        font-size: var(--font-size-s);
+        background: transparent;
+        font-family: var(--font-family-main);
+    }
+}
